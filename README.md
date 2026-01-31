@@ -42,16 +42,11 @@ Where:
 - [Raylib](https://www.raylib.com/) - Graphics library for rendering
 - C++ compiler (g++, clang, etc.)
 
-## Compilation
+## Compilation And Running
 
 ```bash
-g++ -o charges charges.cpp -lraylib -lm
-```
+g++ -o charges charges.cpp -lraylib -lGL -lm -lpthread -ldl -lrt -lX11 && ./charges
 
-## Running
-
-```bash
-./charges
 ```
 
 The window will open showing the animated simulation. Close the window to exit.
